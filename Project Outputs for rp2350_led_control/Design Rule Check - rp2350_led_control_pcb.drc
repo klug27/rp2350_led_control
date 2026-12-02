@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : E:\Tuto_HardwareDesign\rp2350_led_control\rp2350_led_control_pcb.PcbDoc
-Date     : 13-11-26
-Time     : 11:27:34
+Date     : 01-12-26
+Time     : 16:24:36
 
 Processing Rule : Clearance Constraint (Gap=0.127mm) ((InDifferentialPairClass('All Differential Pairs'))),((InDifferentialPairClass('All Differential Pairs')))
 Rule Violations :0
@@ -13,9 +13,7 @@ Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
 Rule Violations :0
 
 Processing Rule : Un-Routed Net Constraint ( (All) )
-   Violation between Un-Routed Net Constraint: Net +3V3 Between Track (76.712mm,102.102mm)(76.718mm,102.096mm) on L3(PWR) And Pad TP5-1(82.068mm,110.077mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net +3V3 Between Pad TP5-1(82.068mm,110.077mm) on Multi-Layer And Track (87.759mm,79.098mm)(87.759mm,106.462mm) on L3(PWR) 
-Rule Violations :2
+Rule Violations :0
 
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
@@ -34,7 +32,21 @@ Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
 Rule Violations :4
 
 Processing Rule : Hole To Hole Clearance (Gap=0.2mm) (All),(All)
-Rule Violations :0
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (11.892mm,27.334mm) from L1(SIG) to L4(SIG) And Via (11.892mm,27.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (17.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (17.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (21.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (21.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (25.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (25.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (29.892mm,71.334mm) from L1(SIG) to L4(SIG) And Via (29.892mm,71.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (3.892mm,59.334mm) from L1(SIG) to L4(SIG) And Via (3.892mm,59.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (31.892mm,11.334mm) from L1(SIG) to L4(SIG) And Via (31.892mm,11.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (31.892mm,75.334mm) from L1(SIG) to L4(SIG) And Via (31.892mm,75.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (31.892mm,83.334mm) from L1(SIG) to L4(SIG) And Via (31.892mm,83.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (33.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (33.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (37.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (37.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (5.892mm,55.334mm) from L1(SIG) to L4(SIG) And Via (5.892mm,55.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (7.892mm,59.334mm) from L1(SIG) to L4(SIG) And Via (7.892mm,59.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (9.892mm,55.334mm) from L1(SIG) to L4(SIG) And Via (9.892mm,55.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
+Rule Violations :14
 
 Processing Rule : Minimum Solder Mask Sliver (Gap=0.1mm) (All),(All)
 Rule Violations :0
@@ -46,6 +58,7 @@ Processing Rule : Silk To Solder Mask (Clearance=0.01mm) (IsPad),(All)
 Rule Violations :0
 
 Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (0.069mm < 0.254mm) Between Text "C103" (56.334mm,122.054mm) on Top Overlay And Text "R103" (52.938mm,123.147mm) on Top Overlay Silk Text to Silk Clearance [0.069mm]
    Violation between Silk To Silk Clearance Constraint: (0.203mm < 0.254mm) Between Text "ESP32" (121.608mm,28.097mm) on Top Overlay And Track (121.244mm,28.35mm)(122.914mm,28.35mm) on Top Overlay Silk Text to Silk Clearance [0.203mm]
    Violation between Silk To Silk Clearance Constraint: (0.09mm < 0.254mm) Between Text "ESP32" (93.837mm,126.278mm) on Top Overlay And Track (92.721mm,125.908mm)(92.721mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0.09mm]
    Violation between Silk To Silk Clearance Constraint: (0.155mm < 0.254mm) Between Text "ESP32" (93.837mm,126.278mm) on Top Overlay And Track (92.721mm,130.612mm)(94.015mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0.155mm]
@@ -75,12 +88,10 @@ Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
    Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (93.849mm,123.117mm) on Top Overlay And Track (92.721mm,125.908mm)(92.721mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0mm]
    Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (93.849mm,123.117mm) on Top Overlay And Track (92.721mm,125.908mm)(94.015mm,125.908mm) on Top Overlay Silk Text to Silk Clearance [0mm]
    Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (93.849mm,123.117mm) on Top Overlay And Track (94.015mm,125.908mm)(94.015mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-Rule Violations :29
+Rule Violations :30
 
 Processing Rule : Net Antennae (Tolerance=0mm) (All)
-   Violation between Net Antennae: Track (76.712mm,102.102mm)(76.718mm,102.096mm) on L3(PWR) 
-   Violation between Net Antennae: Track (76.712mm,102.102mm)(76.718mm,102.096mm) on L3(PWR) 
-Rule Violations :2
+Rule Violations :0
 
 Processing Rule : Board Clearance Constraint (Gap=0mm) (All)
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.862mm,25.776mm)(-1.862mm,28.896mm) on Top Overlay 
@@ -118,6 +129,6 @@ Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (Al
 Rule Violations :0
 
 
-Violations Detected : 66
+Violations Detected : 77
 Waived Violations : 0
-Time Elapsed        : 00:00:04
+Time Elapsed        : 00:00:02
