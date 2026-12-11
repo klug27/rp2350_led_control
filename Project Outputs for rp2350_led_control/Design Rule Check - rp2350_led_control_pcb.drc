@@ -1,12 +1,22 @@
 Protel Design System Design Rule Check
 PCB File : E:\Tuto_HardwareDesign\rp2350_led_control\rp2350_led_control_pcb.PcbDoc
-Date     : 01-12-26
-Time     : 16:24:36
+Date     : 09-12-26
+Time     : 17:10:54
 
-Processing Rule : Clearance Constraint (Gap=0.127mm) ((InDifferentialPairClass('All Differential Pairs'))),((InDifferentialPairClass('All Differential Pairs')))
-Rule Violations :0
+ERROR : More than 500 violations detected, DRC was stopped
+
+WARNING: Design contains shelved or modified (but not repoured) polygons. The result of DRC is not correct. Recommended to restore/repour all polygons and proceed with DRC again
+   Polygon named: GND_PWR_L1 In net GND On L1(SIG)
+   Polygon named: GND_PWR_L3 In net GND On L3(PWR)
+   Polygon named: GND_PWR_L4 In net GND On L4(SIG)
 
 Processing Rule : Clearance Constraint (Gap=0.2mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.15mm) (InNetClass('SDCARD')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.127mm) ((InDifferentialPairClass('All Differential Pairs'))),((InDifferentialPairClass('All Differential Pairs')))
 Rule Violations :0
 
 Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
@@ -16,37 +26,25 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
 Rule Violations :0
 
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
-Rule Violations :0
+   Violation between Modified Polygon: Polygon Shelved  (GND_PWR_L1) on L1(SIG) 
+   Violation between Modified Polygon: Polygon Shelved  (GND_PWR_L3) on L3(PWR) 
+   Violation between Modified Polygon: Polygon Shelved  (GND_PWR_L4) on L4(SIG) 
+Rule Violations :3
 
 Processing Rule : Width Constraint (Min=0.2mm) (Max=1mm) (Preferred=0.3mm) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=0.254mm) (Preferred=0.254mm) (InNetClass('SDCARD'))
 Rule Violations :0
 
 Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
 Rule Violations :0
 
 Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
-   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-MH(138.906mm,5.502mm) on Multi-Layer Actual Hole Size = 3.2mm
-   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-MH(139.035mm,122.188mm) on Multi-Layer Actual Hole Size = 3.2mm
-   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-MH(17.812mm,3.987mm) on Multi-Layer Actual Hole Size = 3.2mm
-   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-MH(46.338mm,125.848mm) on Multi-Layer Actual Hole Size = 3.2mm
-Rule Violations :4
+Rule Violations :0
 
 Processing Rule : Hole To Hole Clearance (Gap=0.2mm) (All),(All)
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (11.892mm,27.334mm) from L1(SIG) to L4(SIG) And Via (11.892mm,27.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (17.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (17.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (21.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (21.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (25.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (25.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (29.892mm,71.334mm) from L1(SIG) to L4(SIG) And Via (29.892mm,71.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (3.892mm,59.334mm) from L1(SIG) to L4(SIG) And Via (3.892mm,59.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (31.892mm,11.334mm) from L1(SIG) to L4(SIG) And Via (31.892mm,11.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (31.892mm,75.334mm) from L1(SIG) to L4(SIG) And Via (31.892mm,75.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (31.892mm,83.334mm) from L1(SIG) to L4(SIG) And Via (31.892mm,83.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (33.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (33.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (37.892mm,7.334mm) from L1(SIG) to L4(SIG) And Via (37.892mm,7.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (5.892mm,55.334mm) from L1(SIG) to L4(SIG) And Via (5.892mm,55.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (7.892mm,59.334mm) from L1(SIG) to L4(SIG) And Via (7.892mm,59.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Via (9.892mm,55.334mm) from L1(SIG) to L4(SIG) And Via (9.892mm,55.334mm) from L1(SIG) to L4(SIG) Pad/Via Touching Holes
-Rule Violations :14
+Rule Violations :0
 
 Processing Rule : Minimum Solder Mask Sliver (Gap=0.1mm) (All),(All)
 Rule Violations :0
@@ -58,65 +56,498 @@ Processing Rule : Silk To Solder Mask (Clearance=0.01mm) (IsPad),(All)
 Rule Violations :0
 
 Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
-   Violation between Silk To Silk Clearance Constraint: (0.069mm < 0.254mm) Between Text "C103" (56.334mm,122.054mm) on Top Overlay And Text "R103" (52.938mm,123.147mm) on Top Overlay Silk Text to Silk Clearance [0.069mm]
-   Violation between Silk To Silk Clearance Constraint: (0.203mm < 0.254mm) Between Text "ESP32" (121.608mm,28.097mm) on Top Overlay And Track (121.244mm,28.35mm)(122.914mm,28.35mm) on Top Overlay Silk Text to Silk Clearance [0.203mm]
-   Violation between Silk To Silk Clearance Constraint: (0.09mm < 0.254mm) Between Text "ESP32" (93.837mm,126.278mm) on Top Overlay And Track (92.721mm,125.908mm)(92.721mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0.09mm]
-   Violation between Silk To Silk Clearance Constraint: (0.155mm < 0.254mm) Between Text "ESP32" (93.837mm,126.278mm) on Top Overlay And Track (92.721mm,130.612mm)(94.015mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0.155mm]
-   Violation between Silk To Silk Clearance Constraint: (0.112mm < 0.254mm) Between Text "ESP32" (93.837mm,126.278mm) on Top Overlay And Track (94.015mm,125.908mm)(94.015mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0.112mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "RP" (86.267mm,57.224mm) on Top Overlay And Track (85.939mm,56.886mm)(85.939mm,58.527mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "RP" (86.267mm,57.224mm) on Top Overlay And Track (85.939mm,56.886mm)(92.844mm,56.886mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "RP" (86.267mm,57.224mm) on Top Overlay And Track (85.939mm,58.527mm)(92.844mm,58.527mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (0.245mm < 0.254mm) Between Text "RP2350" (114.351mm,124.94mm) on Top Overlay And Track (113.09mm,120.323mm)(113.09mm,130.443mm) on Top Overlay Silk Text to Silk Clearance [0.245mm]
-   Violation between Silk To Silk Clearance Constraint: (0.102mm < 0.254mm) Between Text "RP2350" (78.523mm,125.485mm) on Top Overlay And Track (77.406mm,125.083mm)(77.406mm,130.523mm) on Top Overlay Silk Text to Silk Clearance [0.102mm]
-   Violation between Silk To Silk Clearance Constraint: (0.189mm < 0.254mm) Between Text "RP2350" (78.523mm,125.485mm) on Top Overlay And Track (77.406mm,130.523mm)(78.7mm,130.523mm) on Top Overlay Silk Text to Silk Clearance [0.189mm]
-   Violation between Silk To Silk Clearance Constraint: (0.112mm < 0.254mm) Between Text "RP2350" (78.523mm,125.485mm) on Top Overlay And Track (78.7mm,125.083mm)(78.7mm,130.523mm) on Top Overlay Silk Text to Silk Clearance [0.112mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "S3" (121.606mm,23.366mm) on Top Overlay And Track (121.244mm,21.481mm)(121.244mm,28.35mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "S3" (121.606mm,23.366mm) on Top Overlay And Track (121.244mm,21.481mm)(122.914mm,21.481mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "S3" (121.606mm,23.366mm) on Top Overlay And Track (122.914mm,21.481mm)(122.914mm,28.35mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "SD" (104.748mm,20.58mm) on Top Overlay And Track (103.432mm,15.251mm)(103.432mm,22.681mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "SD" (104.748mm,20.58mm) on Top Overlay And Track (103.432mm,22.681mm)(105.11mm,22.681mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "SD" (104.748mm,20.58mm) on Top Overlay And Track (105.11mm,15.251mm)(105.11mm,22.681mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "UART" (114.362mm,120.647mm) on Top Overlay And Track (113.09mm,120.323mm)(113.09mm,130.443mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "UART" (114.362mm,120.647mm) on Top Overlay And Track (113.09mm,120.323mm)(114.698mm,120.323mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "UART" (114.362mm,120.647mm) on Top Overlay And Track (114.698mm,120.323mm)(114.698mm,130.443mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "UART" (132.986mm,121.669mm) on Top Overlay And Track (131.695mm,121.323mm)(131.695mm,130.425mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "UART" (132.986mm,121.669mm) on Top Overlay And Track (131.695mm,121.323mm)(133.348mm,121.323mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "UART" (132.986mm,121.669mm) on Top Overlay And Track (133.348mm,121.323mm)(133.348mm,130.425mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (78.535mm,122.324mm) on Top Overlay And Track (77.406mm,125.083mm)(77.406mm,130.523mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (78.535mm,122.324mm) on Top Overlay And Track (77.406mm,125.083mm)(78.7mm,125.083mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (78.535mm,122.324mm) on Top Overlay And Track (78.7mm,125.083mm)(78.7mm,130.523mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (93.849mm,123.117mm) on Top Overlay And Track (92.721mm,125.908mm)(92.721mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (93.849mm,123.117mm) on Top Overlay And Track (92.721mm,125.908mm)(94.015mm,125.908mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "USB" (93.849mm,123.117mm) on Top Overlay And Track (94.015mm,125.908mm)(94.015mm,130.612mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-Rule Violations :30
-
-Processing Rule : Net Antennae (Tolerance=0mm) (All)
 Rule Violations :0
 
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+   Violation between Net Antennae: Via (1.892mm,14.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (1.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (1.892mm,62.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (1.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (1.892mm,80.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (1.892mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (10.061mm,35.243mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (10.215mm,52.077mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (10.823mm,53.656mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (10.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (10.892mm,44.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (100.172mm,20.934mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.639mm,68.337mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,60.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,75.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (101.642mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (102.304mm,54.083mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (102.888mm,125.713mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.517mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.517mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.517mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.517mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.517mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.517mm,49.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.517mm,57.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.528mm,25.146mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (103.57mm,13.874mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.072mm,12.371mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,30.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,68.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (105.392mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (107.267mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (107.267mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (107.267mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (107.267mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (107.267mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (107.267mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (107.267mm,87.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,45.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,60.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,68.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (109.142mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (11.354mm,69.624mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (11.642mm,105.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (111.017mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (111.017mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (111.017mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (111.017mm,64.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (111.017mm,72.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (111.017mm,87.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (111.017mm,94.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,45.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (112.892mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (114.767mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (114.767mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (114.767mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (114.767mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (114.767mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (114.767mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (115.226mm,31.747mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (115.779mm,35.284mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,15.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,30.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,68.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (116.642mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,87.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (118.517mm,94.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (12.661mm,80.095mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (12.919mm,97.832mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,15.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,60.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,68.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (120.392mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (121.208mm,31.992mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (121.406mm,126.203mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,57.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,87.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (122.267mm,94.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (124.142mm,15.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (124.142mm,60.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (124.142mm,68.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (124.142mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (124.142mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (124.142mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (125.022mm,115.786mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (125.477mm,4.371mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (125.523mm,48.536mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (125.543mm,75.827mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (125.762mm,53.33mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (125.876mm,60.684mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (126.017mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (126.017mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (126.017mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (126.017mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (126.926mm,18.841mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (127.401mm,86.408mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (127.892mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (128.357mm,126.749mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (128.385mm,125.71mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (129.707mm,52.729mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (129.767mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (129.767mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (129.767mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (129.767mm,4.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (13.517mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (131.642mm,15.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (131.642mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (131.974mm,120.067mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.038mm,41.793mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.223mm,45.8mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.517mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.517mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.517mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.517mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.517mm,4.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.633mm,30.111mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.874mm,74.031mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (133.889mm,68.443mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (134.885mm,68.437mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,60.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.392mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (135.897mm,53.121mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (136.422mm,44.275mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.267mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.267mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.267mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.267mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.267mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.267mm,64.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.267mm,87.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (137.787mm,34.291mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (138.198mm,51.658mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,105.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,60.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,68.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (139.142mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (14.123mm,95.833mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (14.768mm,80.011mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (141.017mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (141.017mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (141.017mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (141.017mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (141.017mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (141.017mm,87.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (141.017mm,94.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (143.027mm,27.437mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (143.077mm,35.639mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (15.392mm,105.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (15.392mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (15.961mm,78.458mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (16.72mm,24.624mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (16.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (16.96mm,26.877mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (17.267mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (17.267mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (17.913mm,46.135mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.131mm,96.435mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.142mm,105.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.142mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.142mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.218mm,44.108mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.432mm,26.987mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.513mm,70.891mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (19.901mm,93.136mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (20.044mm,28.977mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (20.61mm,109.788mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (20.65mm,108.548mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (20.713mm,119.825mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (20.728mm,118.285mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (21.017mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (21.392mm,5.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (21.431mm,125.239mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (22.537mm,28.867mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (22.892mm,105.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (22.892mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (22.892mm,74.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.052mm,46.091mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.062mm,54.807mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.066mm,57.754mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.17mm,67.392mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.546mm,117.31mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.608mm,110.809mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.622mm,107.417mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.642mm,72.391mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (23.811mm,38.556mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (25.114mm,89.453mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (25.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (27.392mm,17.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (27.392mm,5.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (28.738mm,91.668mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (28.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (28.892mm,56.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (28.892mm,74.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (28.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (28.892mm,86.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (29.189mm,6.899mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (3.392mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (3.392mm,29.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (3.392mm,77.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (3.392mm,95.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (30.382mm,123.471mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (30.392mm,17.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (30.392mm,59.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (30.392mm,71.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (30.401mm,125.414mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (30.65mm,52.21mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.055mm,39.569mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.115mm,8.799mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.14mm,65.742mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.849mm,124.824mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.892mm,62.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.892mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (31.901mm,69.01mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (33.392mm,11.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (33.392mm,71.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (33.392mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (33.629mm,55.574mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (34.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (34.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (37.892mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (37.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (37.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (37.892mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (39.069mm,113.023mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (39.722mm,111.023mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (39.767mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (4.142mm,105.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (4.142mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (4.142mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (4.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (4.892mm,26.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (4.892mm,62.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (40.128mm,118.544mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (40.133mm,119.698mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (40.135mm,108.611mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (40.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (40.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (40.892mm,92.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (41.642mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (41.642mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (43.517mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (43.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (45.392mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (45.392mm,95.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (47.267mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (49.892mm,2.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (49.892mm,92.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (5.182mm,49.627mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (5.449mm,51.733mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (50.831mm,20.136mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (51.017mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (51.017mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (51.392mm,101.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (51.392mm,95.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (51.95mm,20.788mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (52.892mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (53.84mm,53.903mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (54.754mm,52.612mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (54.767mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (54.767mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (56.59mm,60.425mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (56.642mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (56.642mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (56.642mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (56.642mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (57.687mm,42.337mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (58.517mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (58.517mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (58.517mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (58.851mm,69.851mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (58.891mm,63.304mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (59.651mm,76.934mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (6.017mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (6.376mm,37.029mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (6.392mm,101.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (6.392mm,29.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (6.392mm,95.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (6.414mm,53.739mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (60.058mm,83.257mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (60.392mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (61.65mm,42.365mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (62.267mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (62.267mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (62.947mm,38.309mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (66.017mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (66.017mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (66.017mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (66.017mm,34.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (67.892mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (67.892mm,15.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (67.892mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (67.892mm,38.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (67.892mm,75.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (67.892mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (67.892mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (68.616mm,121.98mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (68.646mm,120.982mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (69.767mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (69.767mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (69.767mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (69.767mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (69.767mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (69.767mm,34.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (69.767mm,94.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (7.503mm,76.212mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (7.892mm,105.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (7.892mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (7.892mm,44.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (7.892mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (70.6mm,41.645mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (70.811mm,47.298mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (71.642mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (71.642mm,15.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (71.642mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (71.881mm,46.756mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (73.517mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (73.517mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (73.517mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (73.754mm,43.078mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (74.767mm,59.736mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (75.392mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (75.392mm,75.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (75.414mm,120.973mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (77.267mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (77.267mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (77.267mm,72.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (77.267mm,87.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (77.374mm,62.936mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (77.503mm,10.159mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (79.142mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (79.142mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (79.142mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (79.142mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (79.142mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (79.142mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (8.945mm,82.368mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (80.843mm,43.944mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (80.907mm,35.353mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.017mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.017mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.017mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.017mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.017mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.017mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.017mm,79.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (81.907mm,33.454mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (82.726mm,44.863mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (82.892mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (82.892mm,15.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (82.892mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (82.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (82.892mm,90.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (82.892mm,98.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (83.436mm,41.958mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (83.484mm,38.758mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (83.485mm,35.713mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (83.548mm,121.541mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (83.573mm,120.572mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (83.73mm,28.575mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (84.767mm,102.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (84.767mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (84.767mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (84.767mm,42.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (85.046mm,62.675mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (85.098mm,40.246mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (86.303mm,48.238mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (86.642mm,128.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (86.642mm,68.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (87.217mm,38.609mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (87.725mm,52.548mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (88.517mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (88.517mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (9.392mm,23.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (9.392mm,29.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (9.767mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (90.063mm,20.449mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (90.392mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (90.392mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (90.392mm,83.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (90.431mm,121.538mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (90.463mm,120.54mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (90.611mm,37.958mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (91.869mm,28.695mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (92.068mm,39.254mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (92.267mm,109.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (92.267mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (92.267mm,12.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (92.267mm,94.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (93.205mm,18.2mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (94.049mm,38.237mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (94.139mm,60.837mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (94.142mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (94.142mm,120.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (94.142mm,75.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (94.142mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (96.017mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (96.017mm,19.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (96.017mm,27.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (96.017mm,79.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (97.467mm,37.252mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (97.482mm,34.953mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (97.892mm,113.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (97.892mm,75.834mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (97.892mm,8.334mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (98.894mm,22.809mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (99.767mm,117.084mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (99.767mm,124.584mm) from L1(SIG) to L4(SIG) 
+   Violation between Net Antennae: Via (99.767mm,57.084mm) from L1(SIG) to L4(SIG) 
+Rule Violations :463
+
 Processing Rule : Board Clearance Constraint (Gap=0mm) (All)
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.862mm,25.776mm)(-1.862mm,28.896mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.862mm,28.896mm)(-1.862mm,34.816mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.862mm,34.816mm)(26.358mm,34.816mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.874mm,25.764mm)(-1.862mm,25.776mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.874mm,25.764mm)(9.668mm,25.764mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.958mm,35.766mm)(-1.958mm,38.887mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.958mm,38.887mm)(-1.958mm,44.807mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.958mm,44.807mm)(26.262mm,44.807mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.97mm,35.755mm)(-1.958mm,35.766mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.97mm,35.755mm)(9.572mm,35.755mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.995mm,52.581mm)(-1.995mm,55.701mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.995mm,55.701mm)(-1.995mm,61.621mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-1.995mm,61.621mm)(26.225mm,61.621mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (143.484mm,22.326mm)(150.234mm,22.326mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (143.484mm,40.326mm)(150.234mm,40.326mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (150.234mm,22.326mm)(150.234mm,40.326mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.006mm,52.569mm)(-1.995mm,52.581mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.006mm,52.569mm)(9.536mm,52.569mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.09mm,68.77mm)(-2.09mm,71.89mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.09mm,71.89mm)(-2.09mm,77.81mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.09mm,77.81mm)(26.13mm,77.81mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.102mm,68.758mm)(-2.09mm,68.77mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.102mm,68.758mm)(9.44mm,68.758mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.116mm,47.62mm)(-2.116mm,50.74mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.116mm,50.74mm)(-2.116mm,56.66mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.116mm,56.66mm)(26.104mm,56.66mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.128mm,47.608mm)(-2.116mm,47.62mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.128mm,47.608mm)(9.414mm,47.608mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.29mm,89.83mm)(-2.29mm,92.95mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.29mm,92.95mm)(-2.29mm,98.87mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.29mm,98.87mm)(25.93mm,98.87mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.302mm,89.818mm)(-2.29mm,89.83mm) on Top Overlay 
-   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.302mm,89.818mm)(9.24mm,89.818mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.173mm,85.675mm)(-2.173mm,88.795mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.173mm,88.795mm)(-2.173mm,94.715mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.173mm,94.715mm)(26.047mm,94.715mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.185mm,85.663mm)(-2.173mm,85.675mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (-2.185mm,85.663mm)(9.357mm,85.663mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (67.53mm,130.9mm)(67.53mm,131.3mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (67.53mm,131.3mm)(76.47mm,131.3mm) on Top Overlay 
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (76.47mm,130.9mm)(76.47mm,131.3mm) on Top Overlay 
@@ -125,10 +556,18 @@ Processing Rule : Board Clearance Constraint (Gap=0mm) (All)
    Violation between Board Outline Clearance(Outline Edge): (Collision < 0.254mm) Between Board Edge And Track (91.47mm,130.9mm)(91.47mm,131.3mm) on Top Overlay 
 Rule Violations :29
 
+Processing Rule : Matched Lengths(Tolerance=0.25mm) (InNetClass('SDCARD'))
+   Violation between Matched Net Lengths: Between Net SD_CMD And Net SD_DAT3 Length:49.89mm is not within 0.25mm tolerance of Length:57.968mm (7.828mm short) 
+   Violation between Matched Net Lengths: Between Net SD_DAT0 And Net SD_DAT3 Length:49.387mm is not within 0.25mm tolerance of Length:57.968mm (8.33mm short) 
+   Violation between Matched Net Lengths: Between Net SD_DAT1 And Net SD_DAT3 Length:48.869mm is not within 0.25mm tolerance of Length:57.968mm (8.849mm short) 
+   Violation between Matched Net Lengths: Between Net SD_DAT2 And Net SD_DAT3 Length:49.417mm is not within 0.25mm tolerance of Length:57.968mm (8.3mm short) 
+   Violation between Matched Net Lengths: Between Net SD_DAT3 And Net SD_SCK Length:48.377mm is not within 0.25mm tolerance of Length:57.968mm (9.341mm short) 
+Rule Violations :5
+
 Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
 Rule Violations :0
 
 
-Violations Detected : 77
+Violations Detected : 500
 Waived Violations : 0
-Time Elapsed        : 00:00:02
+Time Elapsed        : 00:00:03
